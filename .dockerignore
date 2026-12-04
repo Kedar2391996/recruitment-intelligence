@@ -1,0 +1,81 @@
+# Git metadata
+.git
+.gitignore
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+**/credentials.json
+**/secrets.json
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Python generated files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/*.egg-info/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+tests/
+scripts/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.bak
+**/*.bak.*
+**/*.backup
+**/*.old
+logs/
+temp/
+tmp/
+
+# Generated investigation outputs
+**/*_inspection.txt
+**/*_sample.json
+bottleneck_results.json
+
+# Database backups
+backups/
+database_backups/
+db_backups/
+postgres_data/
+**/*.dump
+**/*.sql.gz
+**/*.sql.bak
+**/*.dump.gz
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+
+# Operating system files
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini**/*_backup
+
+# Source code backups
+**/*_backup
+**/*.original_backup
+**/*.execution_backup

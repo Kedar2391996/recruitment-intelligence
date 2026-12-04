@@ -1,0 +1,167 @@
+[
+    {
+        "client_code": "CL001",
+        "document_code": "SLA001",
+        "document_type": "SLA_POLICY",
+        "document_title": "Recruitment SLA Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SLA001_v1.0.md",
+        "relative_path": "CL001/SLA001_v1.0.md"
+    },
+    {
+        "client_code": "CL001",
+        "document_code": "SUP001",
+        "document_type": "SUPPLIER_DISTRIBUTION_SOP",
+        "document_title": "Supplier Distribution SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SUP001_v1.0.md",
+        "relative_path": "CL001/SUP001_v1.0.md"
+    },
+    {
+        "client_code": "CL001",
+        "document_code": "SCR001",
+        "document_type": "RECRUITMENT_SCREENING_SOP",
+        "document_title": "Recruitment Screening SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SCR001_v1.0.md",
+        "relative_path": "CL001/SCR001_v1.0.md"
+    },
+    {
+        "client_code": "CL001",
+        "document_code": "INT001",
+        "document_type": "INTERVIEW_MANAGEMENT_SOP",
+        "document_title": "Interview Management SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "INT001_v1.0.md",
+        "relative_path": "CL001/INT001_v1.0.md"
+    },
+    {
+        "client_code": "CL001",
+        "document_code": "CAP001",
+        "document_type": "CORRECTIVE_ACTION_POLICY",
+        "document_title": "Corrective Action Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "CAP001_v1.0.md",
+        "relative_path": "CL001/CAP001_v1.0.md"
+    },
+    {
+        "client_code": "CL002",
+        "document_code": "SLA001",
+        "document_type": "SLA_POLICY",
+        "document_title": "Recruitment SLA Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SLA001_v1.0.md",
+        "relative_path": "CL002/SLA001_v1.0.md"
+    },
+    {
+        "client_code": "CL002",
+        "document_code": "SUP001",
+        "document_type": "SUPPLIER_DISTRIBUTION_SOP",
+        "document_title": "Supplier Distribution SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SUP001_v1.0.md",
+        "relative_path": "CL002/SUP001_v1.0.md"
+    },
+    {
+        "client_code": "CL002",
+        "document_code": "SCR001",
+        "document_type": "RECRUITMENT_SCREENING_SOP",
+        "document_title": "Recruitment Screening SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SCR001_v1.0.md",
+        "relative_path": "CL002/SCR001_v1.0.md"
+    },
+    {
+        "client_code": "CL002",
+        "document_code": "INT001",
+        "document_type": "INTERVIEW_MANAGEMENT_SOP",
+        "document_title": "Interview Management SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "INT001_v1.0.md",
+        "relative_path": "CL002/INT001_v1.0.md"
+    },
+    {
+        "client_code": "CL002",
+        "document_code": "CAP001",
+        "document_type": "CORRECTIVE_ACTION_POLICY",
+        "document_title": "Corrective Action Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "CAP001_v1.0.md",
+        "relative_path": "CL002/CAP001_v1.0.md"
+    },
+    {
+        "client_code": "CL003",
+        "document_code": "SLA001",
+        "document_type": "SLA_POLICY",
+        "document_title": "Recruitment SLA Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SLA001_v1.0.md",
+        "relative_path": "CL003/SLA001_v1.0.md"
+    },
+    {
+        "client_code": "CL003",
+        "document_code": "SUP001",
+        "document_type": "SUPPLIER_DISTRIBUTION_SOP",
+        "document_title": "Supplier Distribution SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SUP001_v1.0.md",
+        "relative_path": "CL003/SUP001_v1.0.md"
+    },
+    {
+        "client_code": "CL003",
+        "document_code": "SCR001",
+        "document_type": "RECRUITMENT_SCREENING_SOP",
+        "document_title": "Recruitment Screening SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "SCR001_v1.0.md",
+        "relative_path": "CL003/SCR001_v1.0.md"
+    },
+    {
+        "client_code": "CL003",
+        "document_code": "INT001",
+        "document_type": "INTERVIEW_MANAGEMENT_SOP",
+        "document_title": "Interview Management SOP",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "INT001_v1.0.md",
+        "relative_path": "CL003/INT001_v1.0.md"
+    },
+    {
+        "client_code": "CL003",
+        "document_code": "CAP001",
+        "document_type": "CORRECTIVE_ACTION_POLICY",
+        "document_title": "Corrective Action Policy",
+        "version": "1.0",
+        "effective_from": "2026-11-01",
+        "effective_to": null,
+        "source_filename": "CAP001_v1.0.md",
+        "relative_path": "CL003/CAP001_v1.0.md"
+    }
+]

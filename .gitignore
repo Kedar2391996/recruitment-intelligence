@@ -1,0 +1,105 @@
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# ==========================================
+# Python virtual environments
+# ==========================================
+
+.venv/
+venv/
+env/
+
+# ==========================================
+# Python generated files
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# IDE configuration
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+
+*.log
+*.tmp
+*.bak
+*.bak.*
+*.backup
+*.swp
+*.old
+
+logs/
+temp/
+tmp/
+
+# ==========================================
+# Generated investigation and audit outputs
+# ==========================================
+
+*_inspection.txt
+*_sample.json
+bottleneck_results.json
+
+# ==========================================
+# Database backups and local storage
+# ==========================================
+
+backups/
+database_backups/
+db_backups/
+postgres_data/
+
+*.dump
+*.sql.gz
+*.sql.bak
+*.dump.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini*_backup
+
+# Source code backups
+*_backup
+*.original_backup
+*.execution_backup
